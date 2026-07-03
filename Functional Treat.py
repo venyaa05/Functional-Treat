@@ -1,4 +1,4 @@
-1data = []
+data = []
 
 def input_data():
     global data
